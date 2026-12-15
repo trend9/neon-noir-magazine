@@ -1,5 +1,16 @@
 [
   {
+    "id": "story_20261215",
+    "title": "The Ghost Lantern of Miyajima",
+    "date": "2026-12-15",
+    "location": "Miyajima, an isolated rocky shrine on the shores of the Inland Sea",
+    "excerpt": "A storm brewed across the Inland Sea, mirroring the tempest raging inside Inspector Kenji Sato's soul as he surveyed the lone, weathered shrine on the precipice of a churning tide. Inside, a ghostly lantern flickered. The source of the light was the enigma of the case: a dead woman, a cryptic message, and a fortune in cryptocurrency - all tied to a forgotten shrine on a cursed island.",
+    "content": "The wind whipped Kenji’s robes like a thousand origami cranes, their fragile wings rustling against his face. The shrine, barely visible under the churning waves of the Inland Sea, stood against the raging storm. Its weathered stone, worn smooth by centuries of wind and water, was a silent testament to the relentless passage of time.  Sato, his face a canvas of storm clouds, had been summoned here by the enigmatic Masaru Kaito. The esteemed tech magnate had lost his fortune – not in the usual 'stocks and bonds' kind of way, but in a digital ghost of an island currency, 'Shiroi Hana' - a token built around the legend of the ghost lantern within this very shrine. He'd been found dead, his eyes fixed on a flickering lantern, the message 'The Tide Will Change' scrawled on the wall. The local police, baffled, had sent Kenji to unravel the mystery.",
+    "twist": "As the waves crashed against the shrine, a single clue emerged: a holographic message left in the dead man's pocket. It wasn't a message about the Shiroi Hana or the ghost lantern. It was a personal plea for help, a desperate plea to save his daughter, trapped in a high-security digital prison by a shadowy organization. The organization that Kaito had been fighting - the very same one that had built the Shiroi Hana currency. Kenji's eyes widened as he realized the truth - Kaito hadn’t been murdered; he had been silenced to protect the island’s secrets. The true culprit was Masaru’s daughter, who had designed the Shiroi Hana network and then hacked into it, hoping to use its power to escape the prison she was forced into. The case wasn't about money or even the ghost lantern; it was about the human cost of technological ambition. ",
+    "image_prompt": "A moody dark cinematic photograph of a weathered wooden shrine perched on a rocky cliff overlooking the crashing waves of the Inland Sea. An eerie crimson lantern flickers within the shrine, casting long, skeletal shadows on the stone walls. The storm rages around the shrine, swirling the sea into a vortex of swirling grey and blue. The high tide threatens to swallow the shrine whole. ",
+    "image_url": "stories/2026-12-15.png"
+  },
+  {
     "id": "story_20261214",
     "title": "The Hollow Soughing of the Wind",
     "date": "2026-12-14",
