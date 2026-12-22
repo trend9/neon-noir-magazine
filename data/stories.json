@@ -1,5 +1,16 @@
 [
   {
+    "id": "story_20261222",
+    "title": "The Whispering Tide",
+    "date": "2026-12-22",
+    "location": "Miyajima's Saltwater Shrine",
+    "excerpt": "The tide rolled in, swallowing the shrine whole, leaving only a desolate, echoing expanse of dark granite and whispering reeds.  He felt the familiar prickle of unease, the ghost of a hundred forgotten secrets swirling in the salty wind.",
+    "content": "The air was thick with the scent of salt and incense, a strange, acrid dissonance that clung to the back of his throat. Kenji, with his worn kente cloth robes and eyes perpetually shadowed by the relentless humidity, stood amidst the echoing emptiness of the submerged shrine. He was a man of paradox, a curator of the absurd, a scholar of the mundane.  The shrine, an anachronistic monument to an archaic faith, had long since surrendered to the relentless tide. Its once-bright vermilion paint, now a faded ghost of a colour, whispered tales of forgotten rituals.  Even the weathered stone, once a stoic guardian of the island's secrets, seemed to crumble under the relentless assault of the ocean.   Kenji's gaze swept across the bleached, skeletal remains of the shrine's structure, its secrets locked away beneath the water's unforgiving grip. The whispers of the tide were not just the water’s hum, they were a chorus of forgotten chants, echoes of a history he yearned to understand. The silence was broken only by the rhythmic creak of the old wood, a mournful symphony of decay.  He'd come for an answer, but the answer, he felt, was hidden beneath the crashing waves, just out of his reach.",
+    "twist": "As the shrine began to crumble beneath the tide, Kenji discovered, hidden in a hollowed-out log, a single, weathered, ivory scroll. The inscription, written in a faded, intricate script, read: 'The island's heart is but a mirror. What you seek is not what you find.'  Suddenly, the water rose, enveloping him, its coldness a tangible shock. He was being pulled into the heart of the shrine, a silent abyss, an endless reflection of his own existential emptiness.",
+    "image_prompt": "An eerie, black and white photograph of a crumbling shrine engulfed by the ocean at a low tide, the structure’s silhouette barely visible beneath the water. A single, ivory scroll, partially submerged, reveals a cryptic inscription in its shadow. High contrast, dramatic lighting, a melancholy atmosphere, evocative of old Japanese woodblock prints, photorealistic 16:9.",
+    "image_url": "stories/2026-12-22.png"
+  },
+  {
     "id": "story_20261221",
     "title": "The Hollow Soughing of the Wind",
     "date": "2026-12-21",
